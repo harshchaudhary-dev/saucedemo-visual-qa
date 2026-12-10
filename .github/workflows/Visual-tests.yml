@@ -1,4 +1,5 @@
 name: Playwright Visual Tests
+workflow_dispatch:
 
 on:
   push:
